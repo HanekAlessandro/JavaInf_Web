@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java - Información Completa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- ===== NAVBAR SECTION ===== -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-logo">
+                <i class="fab fa-java"></i> JavaInfo
+            </a>
+            
+            <button class="navbar-toggle" id="navbarToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="navbar-menu" id="navbarMenu">
+                <li class="navbar-item">
+                    <a href="#concepto" class="navbar-link">Concepto</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="#importancia" class="navbar-link">Importancia</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="#bibliotecas" class="navbar-link">Bibliotecas</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="#metodos" class="navbar-link">Métodos</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="#ciclos" class="navbar-link">Ciclos</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="#ventajas" class="navbar-link">Ventajas/Desventajas</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="#cuando-usar" class="navbar-link">Cuándo Usar</a>
+                </li>
+                <li class="navbar-item dropdown">
+                    <a href="#busqueda-ordenamiento" class="navbar-link dropdown-toggle">
+                        Búsqueda y Ordenamiento <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#ordenamiento" class="dropdown-link">Métodos de Ordenamiento</a>
+                        <a href="#ordenamiento-rapido" class="dropdown-link">Ordenamiento Rápido</a>
+                        <a href="#metodos-busqueda" class="dropdown-link">Métodos de Búsqueda</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">Java: El Lenguaje de Programación Versátil</h1>
+            <p class="hero-subtitle">Aprende todo sobre Java, desde conceptos básicos hasta técnicas avanzadas</p>
+            <p class="hero-description">
+                Java es un lenguaje de programación orientado a objetos, robusto y multiplataforma que ha sido 
+                fundamental en el desarrollo de aplicaciones empresariales, móviles y web durante más de dos décadas.
+            </p>
+            <a href="#concepto" class="hero-button">Comenzar a Explorar</a>
+        </div>
+    </section>
+
+    <!-- ===== MAIN CONTENT SECTION ===== -->
+    <main class="main-content">
+        <!-- ===== CONCEPTO SECTION ===== -->
+        <section id="concepto" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-lightbulb"></i> Concepto de Java
+            </h2>
+            <div class="section-content">
+                <p>
+                    Java es un lenguaje de programación de alto nivel, orientado a objetos y multiplataforma 
+                    desarrollado por Sun Microsystems (actualmente propiedad de Oracle) en 1995. Su filosofía 
+                    "write once, run anywhere" (escribe una vez, ejecuta en cualquier lugar) permite que el código 
+                    Java se ejecute en cualquier dispositivo que tenga una Máquina Virtual Java (JVM) instalada.
+                </p>
+                
+                <div class="card-container">
+                    <div class="card">
+                        <h3 class="card-title">Orientado a Objetos</h3>
+                        <p class="card-content">
+                            Java sigue el paradigma de programación orientada a objetos, organizando el código en 
+                            clases y objetos que interactúan entre sí.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Multiplataforma</h3>
+                        <p class="card-content">
+                            El código Java se compila a bytecode que puede ejecutarse en cualquier sistema con 
+                            una JVM, independientemente de la arquitectura subyacente.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Robusto y Seguro</h3>
+                        <p class="card-content">
+                            Java incluye manejo automático de memoria, verificación de tipos y un modelo de 
+                            seguridad que lo hace robusto y seguro para aplicaciones críticas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== IMPORTANCIA SECTION ===== -->
+        <section id="importancia" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-chart-line"></i> Importancia de Java
+            </h2>
+            <div class="section-content">
+                <p>
+                    Java ha mantenido su relevancia durante más de 25 años gracias a su versatilidad, robustez 
+                    y constante evolución. Es uno de los lenguajes más utilizados en el mundo, especialmente 
+                    en entornos empresariales y de gran escala.
+                </p>
+                
+                <div class="code-example">
+                    // Ejemplo de una aplicación empresarial en Java<br>
+                    public class AplicacionEmpresarial {<br>
+                    &nbsp;&nbsp;public static void main(String[] args) {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;ServicioEmpresarial servicio = new ServicioEmpresarial();<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;servicio.procesarTransaccion();<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;servicio.generarReporte();<br>
+                    &nbsp;&nbsp;}<br>
+                    }
+                </div>
+                
+                <p>
+                    Java es fundamental en el desarrollo de aplicaciones Android, sistemas bancarios, 
+                    plataformas de comercio electrónico y una amplia gama de soluciones empresariales.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== BIBLIOTECAS SECTION ===== -->
+        <section id="bibliotecas" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-book"></i> Bibliotecas y Frameworks de Java
+            </h2>
+            <div class="section-content">
+                <p>
+                    Java cuenta con un ecosistema extenso de bibliotecas y frameworks que facilitan el 
+                    desarrollo de aplicaciones en diversos dominios.
+                </p>
+                
+                <div class="card-container">
+                    <div class="card">
+                        <h3 class="card-title">Spring Framework</h3>
+                        <p class="card-content">
+                            Framework completo para el desarrollo de aplicaciones empresariales en Java, 
+                            proporcionando infraestructura para aplicaciones web, seguridad, acceso a datos, etc.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Hibernate</h3>
+                        <p class="card-content">
+                            Framework de mapeo objeto-relacional (ORM) que simplifica la interacción con 
+                            bases de datos relacionales.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">JavaFX</h3>
+                        <p class="card-content">
+                            Biblioteca para crear aplicaciones de escritorio con interfaces de usuario 
+                            modernas y atractivas.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">JUnit</h3>
+                        <p class="card-content">
+                            Framework para realizar pruebas unitarias en aplicaciones Java, esencial para 
+                            garantizar la calidad del código.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MÉTODOS SECTION ===== -->
+        <section id="metodos" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-cogs"></i> Métodos en Java
+            </h2>
+            <div class="section-content">
+                <p>
+                    En Java, los métodos son bloques de código que realizan una tarea específica y pueden 
+                    ser invocados desde otras partes del programa. Los métodos permiten organizar el código 
+                    en unidades reutilizables.
+                </p>
+                
+                <div class="code-example">
+                    // Ejemplo de definición de métodos en Java<br>
+                    public class Calculadora {<br>
+                    &nbsp;&nbsp;// Método que suma dos números<br>
+                    &nbsp;&nbsp;public int sumar(int a, int b) {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;return a + b;<br>
+                    &nbsp;&nbsp;}<br>
+                    <br>
+                    &nbsp;&nbsp;// Método que verifica si un número es par<br>
+                    &nbsp;&nbsp;public boolean esPar(int numero) {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;return numero % 2 == 0;<br>
+                    &nbsp;&nbsp;}<br>
+                    }
+                </div>
+                
+                <h3>Tipos de métodos</h3>
+                <div class="card-container">
+                    <div class="card">
+                        <h3 class="card-title">Métodos de Instancia</h3>
+                        <p class="card-content">
+                            Operan sobre instancias de una clase y pueden acceder a variables de instancia.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Métodos Estáticos</h3>
+                        <p class="card-content">
+                            Pertenecen a la clase en lugar de a instancias específicas y se invocan usando el nombre de la clase.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Métodos Abstractos</h3>
+                        <p class="card-content">
+                            Se declaran sin implementación en clases abstractas y deben ser implementados por las subclases.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CICLOS SECTION ===== -->
+        <section id="ciclos" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-redo-alt"></i> Ciclos en Java
+            </h2>
+            <div class="section-content">
+                <p>
+                    Los ciclos (o bucles) en Java permiten ejecutar un bloque de código repetidamente 
+                    mientras se cumpla una condición específica. Java ofrece varios tipos de ciclos para 
+                    diferentes situaciones.
+                </p>
+                
+                <div class="code-example">
+                    // Ejemplos de ciclos en Java<br>
+                    <br>
+                    // Ciclo for<br>
+                    for (int i = 0; i < 5; i++) {<br>
+                    &nbsp;&nbsp;System.out.println("Iteración: " + i);<br>
+                    }<br>
+                    <br>
+                    // Ciclo while<br>
+                    int contador = 0;<br>
+                    while (contador < 5) {<br>
+                    &nbsp;&nbsp;System.out.println("Contador: " + contador);<br>
+                    &nbsp;&nbsp;contador++;<br>
+                    }<br>
+                    <br>
+                    // Ciclo do-while<br>
+                    int numero = 1;<br>
+                    do {<br>
+                    &nbsp;&nbsp;System.out.println("Número: " + numero);<br>
+                    &nbsp;&nbsp;numero++;<br>
+                    } while (numero <= 5);
+                </div>
+                
+                <h3>Tipos de ciclos</h3>
+                <div class="card-container">
+                    <div class="card">
+                        <h3 class="card-title">Ciclo for</h3>
+                        <p class="card-content">
+                            Ideal cuando se conoce de antemano el número de iteraciones que se deben realizar.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Ciclo while</h3>
+                        <p class="card-content">
+                            Se ejecuta mientras una condición sea verdadera. La condición se evalúa antes de cada iteración.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Ciclo do-while</h3>
+                        <p class="card-content">
+                            Similar al while, pero garantiza que el bloque de código se ejecute al menos una vez.
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Enhanced for</h3>
+                        <p class="card-content">
+                            Simplifica la iteración sobre arrays y colecciones, eliminando la necesidad de contadores.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== VENTAJAS/DESVENTAJAS SECTION ===== -->
+        <section id="ventajas" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-balance-scale"></i> Ventajas y Desventajas de Java
+            </h2>
+            <div class="section-content">
+                <p>
+                    Como cualquier tecnología, Java tiene sus fortalezas y debilidades. Conocer ambas 
+                    es fundamental para tomar decisiones informadas sobre cuándo utilizarlo.
+                </p>
+                
+                <div class="pros-cons">
+                    <div class="pros">
+                        <h3 class="pros-title">
+                            <i class="fas fa-thumbs-up"></i> Ventajas
+                        </h3>
+                        <ul class="pros-list">
+                            <li>Multiplataforma: "Write once, run anywhere"</li>
+                            <li>Gran ecosistema y comunidad de desarrolladores</li>
+                            <li>Robusto y seguro con manejo automático de memoria</li>
+                            <li>Amplia adopción en el sector empresarial</li>
+                            <li>Rendimiento mejorado con JIT compilation</li>
+                            <li>Orientación a objetos bien implementada</li>
+                            <li>Amplia documentación y recursos de aprendizaje</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="cons">
+                        <h3 class="cons-title">
+                            <i class="fas fa-thumbs-down"></i> Desventajas
+                        </h3>
+                        <ul class="cons-list">
+                            <li>Mayor consumo de memoria comparado con otros lenguajes</li>
+                            <li>Sintaxis más verbosa que lenguajes modernos</li>
+                            <li>Tiempo de inicio más lento debido a la JVM</li>
+                            <li>Menor popularidad en desarrollo front-end web</li>
+                            <li>Pago requerido para algunas versiones empresariales</li>
+                            <li>Curva de aprendizaje moderada para principiantes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CUÁNDO USAR SECTION ===== -->
+        <section id="cuando-usar" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-question-circle"></i> Cuándo Usar Java
+            </h2>
+            <div class="section-content">
+                <p>
+                    Java es una excelente opción para muchos tipos de proyectos, pero no es la solución 
+                    ideal para todos los casos. A continuación, se presentan situaciones donde Java brilla 
+                    y otras donde podría no ser la mejor elección.
+                </p>
+                
+                <div class="card-container">
+                    <div class="card">
+                        <h3 class="card-title">Cuándo SÍ usar Java</h3>
+                        <div class="card-content">
+                            <ul>
+                                <li>Aplicaciones empresariales a gran escala</li>
+                                <li>Sistemas bancarios y financieros</li>
+                                <li>Aplicaciones Android</li>
+                                <li>Sistemas de comercio electrónico</li>
+                                <li>Aplicaciones que requieren alta seguridad</li>
+                                <li>Proyectos con equipos grandes y bien estructurados</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Cuándo NO usar Java</h3>
+                        <div class="card-content">
+                            <ul>
+                                <li>Aplicaciones web con interfaces muy dinámicas</li>
+                                <li>Scripts pequeños y rápidos</li>
+                                <li>Proyectos con recursos limitados de hardware</li>
+                                <li>Aplicaciones que requieren inicio instantáneo</li>
+                                <li>Prototipos rápidos y proyectos MVP</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="code-example">
+                    // Ejemplo: Java es ideal para aplicaciones empresariales<br>
+                    @RestController<br>
+                    public class ControladorCliente {<br>
+                    &nbsp;&nbsp;@Autowired<br>
+                    &nbsp;&nbsp;private ServicioCliente servicioCliente;<br>
+                    <br>
+                    &nbsp;&nbsp;@GetMapping("/clientes/{id}")<br>
+                    &nbsp;&nbsp;public Cliente obtenerCliente(@PathVariable Long id) {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;return servicioCliente.buscarPorId(id);<br>
+                    &nbsp;&nbsp;}<br>
+                    }
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BÚSQUEDA Y ORDENAMIENTO SECTION ===== -->
+        <section id="busqueda-ordenamiento" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-search"></i> Búsqueda y Ordenamiento en Java
+            </h2>
+            <div class="section-content">
+                <p>
+                    La búsqueda y ordenamiento de datos son operaciones fundamentales en programación. 
+                    Estas operaciones pueden realizarse de manera más eficiente después de que una lista 
+                    ha sido ordenada. Existen varios métodos clasificados en tres categorías principales.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== MÉTODOS DE ORDENAMIENTO SECTION ===== -->
+        <section id="ordenamiento" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-sort-amount-down"></i> Métodos de Ordenamiento
+            </h2>
+            <div class="section-content">
+                <p>
+                    Los métodos de ordenamiento básicos son algoritmos simples que funcionan bien para 
+                    listas pequeñas, pero su rendimiento disminuye con listas más grandes.
+                </p>
+                
+                <div class="algorithm-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-button active" data-tab="bubble-sort">Burbuja</button>
+                        <button class="tab-button" data-tab="selection-sort">Selección</button>
+                        <button class="tab-button" data-tab="insertion-sort">Inserción</button>
+                    </div>
+                    
+                    <div class="tab-content">
+                        <div id="bubble-sort" class="tab-pane active">
+                            <h3>Ordenamiento Burbuja (BubbleSort)</h3>
+                            <p><strong>Concepto:</strong> Compara elementos adyacentes y los intercambia si están en el orden incorrecto. Este proceso se repite hasta que no se necesitan más intercambios.</p>
+                            <p><strong>Importancia:</strong> Es uno de los algoritmos más simples de entender e implementar.</p>
+                            <p><strong>Ciclos que usa:</strong> Dos bucles anidados - uno para recorrer la lista y otro para las comparaciones.</p>
+                            
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <h4 class="pros-title">Ventajas</h4>
+                                    <ul class="pros-list">
+                                        <li>Simple de implementar</li>
+                                        <li>Fácil de entender</li>
+                                        <li>Estable (no cambia el orden relativo de elementos iguales)</li>
+                                    </ul>
+                                </div>
+                                <div class="cons">
+                                    <h4 class="cons-title">Desventajas</h4>
+                                    <ul class="cons-list">
+                                        <li>Muy lento para listas grandes</li>
+                                        <li>Complejidad O(n²) en el peor caso</li>
+                                        <li>Ineficiente en comparación con otros algoritmos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Cuándo usarlo:</strong> Solo para listas pequeñas o con fines educativos.</p>
+                            <p><strong>Cuándo no usarlo:</strong> En aplicaciones que requieren alto rendimiento o con listas grandes.</p>
+                            
+                            <div class="code-example">
+                                // Implementación de Bubble Sort en Java<br>
+                                public static void bubbleSort(int[] arr) {<br>
+                                &nbsp;&nbsp;int n = arr.length;<br>
+                                &nbsp;&nbsp;for (int i = 0; i < n-1; i++) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;for (int j = 0; j < n-i-1; j++) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (arr[j] > arr[j+1]) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Intercambiar arr[j] y arr[j+1]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;int temp = arr[j];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[j] = arr[j+1];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[j+1] = temp;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;}<br>
+                                }
+                            </div>
+                        </div>
+                        
+                        <div id="selection-sort" class="tab-pane">
+                            <h3>Ordenamiento por Selección</h3>
+                            <p><strong>Concepto:</strong> Busca el elemento más pequeño en la lista no ordenada y lo coloca al principio, repitiendo este proceso para el resto de la lista.</p>
+                            <p><strong>Importancia:</strong> Es más eficiente que Bubble Sort y sigue siendo simple de entender.</p>
+                            <p><strong>Ciclos que usa:</strong> Dos bucles anidados - uno para la posición actual y otro para buscar el mínimo.</p>
+                            
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <h4 class="pros-title">Ventajas</h4>
+                                    <ul class="pros-list">
+                                        <li>Simple de implementar</li>
+                                        <li>Rendimiento consistente O(n²)</li>
+                                        <li>Realiza menos intercambios que Bubble Sort</li>
+                                    </ul>
+                                </div>
+                                <div class="cons">
+                                    <h4 class="cons-title">Desventajas</h4>
+                                    <ul class="cons-list">
+                                        <li>Complejidad O(n²) incluso en el mejor caso</li>
+                                        <li>No es estable</li>
+                                        <li>Ineficiente para listas grandes</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Cuándo usarlo:</strong> Cuando la memoria es limitada y la lista es pequeña.</p>
+                            <p><strong>Cuándo no usarlo:</strong> Para listas grandes o cuando se necesita estabilidad.</p>
+                            
+                            <div class="code-example">
+                                // Implementación de Selection Sort en Java<br>
+                                public static void selectionSort(int[] arr) {<br>
+                                &nbsp;&nbsp;int n = arr.length;<br>
+                                &nbsp;&nbsp;for (int i = 0; i < n-1; i++) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;int minIdx = i;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;for (int j = i+1; j < n; j++) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (arr[j] < arr[minIdx]) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;minIdx = j;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;// Intercambiar el elemento mínimo con el primero<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;int temp = arr[minIdx];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;arr[minIdx] = arr[i];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;arr[i] = temp;<br>
+                                &nbsp;&nbsp;}<br>
+                                }
+                            </div>
+                        </div>
+                        
+                        <div id="insertion-sort" class="tab-pane">
+                            <h3>Ordenamiento por Inserción</h3>
+                            <p><strong>Concepto:</strong> Construye la lista ordenada un elemento a la vez, insertando cada nuevo elemento en la posición correcta dentro de la parte ya ordenada.</p>
+                            <p><strong>Importancia:</strong> Es eficiente para listas pequeñas y casi ordenadas, y es estable.</p>
+                            <p><strong>Ciclos que usa:</strong> Un bucle para recorrer la lista y otro para insertar cada elemento en su posición correcta.</p>
+                            
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <h4 class="pros-title">Ventajas</h4>
+                                    <ul class="pros-list">
+                                        <li>Eficiente para listas pequeñas o casi ordenadas</li>
+                                        <li>Estable</li>
+                                        <li>Complejidad O(n) en el mejor caso</li>
+                                        <li>Ordenamiento in-place (no requiere memoria adicional)</li>
+                                    </ul>
+                                </div>
+                                <div class="cons">
+                                    <h4 class="cons-title">Desventajas</h4>
+                                    <ul class="cons-list">
+                                        <li>Complejidad O(n²) en el peor caso</li>
+                                        <li>Ineficiente para listas grandes</li>
+                                        <li>Desempeño pobre cuando la lista está en orden inverso</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Cuándo usarlo:</strong> Para listas pequeñas, casi ordenadas, o como parte de algoritmos más complejos.</p>
+                            <p><strong>Cuándo no usarlo:</strong> Para listas grandes desordenadas.</p>
+                            
+                            <div class="code-example">
+                                // Implementación de Insertion Sort en Java<br>
+                                public static void insertionSort(int[] arr) {<br>
+                                &nbsp;&nbsp;int n = arr.length;<br>
+                                &nbsp;&nbsp;for (int i = 1; i < n; i++) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;int key = arr[i];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;int j = i - 1;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;while (j >= 0 && arr[j] > key) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[j + 1] = arr[j];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j = j - 1;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;arr[j + 1] = key;<br>
+                                &nbsp;&nbsp;}<br>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MÉTODOS DE ORDENAMIENTO RÁPIDO SECTION ===== -->
+        <section id="ordenamiento-rapido" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-bolt"></i> Métodos de Ordenamiento Rápido
+            </h2>
+            <div class="section-content">
+                <p>
+                    Los métodos de ordenamiento rápido son algoritmos más eficientes que utilizan 
+                    estrategias como "divide y vencerás" para lograr mejores tiempos de ejecución, 
+                    especialmente con listas grandes.
+                </p>
+                
+                <div class="algorithm-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-button active" data-tab="merge-sort">Mergesort</button>
+                        <button class="tab-button" data-tab="quick-sort">Quicksort</button>
+                        <button class="tab-button" data-tab="heap-sort">Heapsort</button>
+                        <button class="tab-button" data-tab="shell-sort">Shellsort</button>
+                    </div>
+                    
+                    <div class="tab-content">
+                        <div id="merge-sort" class="tab-pane active">
+                            <h3>Mergesort (Ordenación por Mezcla)</h3>
+                            <p><strong>Concepto:</strong> Divide la lista en mitades, ordena cada mitad recursivamente y luego mezcla las mitades ordenadas.</p>
+                            <p><strong>Importancia:</strong> Es un algoritmo estable con complejidad garantizada O(n log n).</p>
+                            <p><strong>Ciclos que usa:</strong> Utiliza recursión y bucles para la mezcla.</p>
+                            
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <h4 class="pros-title">Ventajas</h4>
+                                    <ul class="pros-list">
+                                        <li>Complejidad O(n log n) garantizada</li>
+                                        <li>Estable</li>
+                                        <li>Eficiente para listas grandes</li>
+                                        <li>Funciona bien con datos enlazados</li>
+                                    </ul>
+                                </div>
+                                <div class="cons">
+                                    <h4 class="cons-title">Desventajas</h4>
+                                    <ul class="cons-list">
+                                        <li>Requiere memoria adicional O(n)</li>
+                                        <li>No es in-place</li>
+                                        <li>Más lento en la práctica que Quicksort para arrays</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Cuándo usarlo:</strong> Cuando se necesita estabilidad y rendimiento garantizado.</p>
+                            <p><strong>Cuándo no usarlo:</strong> Cuando la memoria es limitada.</p>
+                            
+                            <div class="code-example">
+                                // Implementación de Merge Sort en Java<br>
+                                public static void mergeSort(int[] arr, int l, int r) {<br>
+                                &nbsp;&nbsp;if (l < r) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;int m = (l + r) / 2;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;mergeSort(arr, l, m);<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;mergeSort(arr, m + 1, r);<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;merge(arr, l, m, r);<br>
+                                &nbsp;&nbsp;}<br>
+                                }<br>
+                                <br>
+                                public static void merge(int[] arr, int l, int m, int r) {<br>
+                                &nbsp;&nbsp;// Implementación de la mezcla<br>
+                                &nbsp;&nbsp;int n1 = m - l + 1;<br>
+                                &nbsp;&nbsp;int n2 = r - m;<br>
+                                &nbsp;&nbsp;int[] L = new int[n1];<br>
+                                &nbsp;&nbsp;int[] R = new int[n2];<br>
+                                &nbsp;&nbsp;// Copiar datos a arrays temporales<br>
+                                &nbsp;&nbsp;for (int i = 0; i < n1; i++)<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;L[i] = arr[l + i];<br>
+                                &nbsp;&nbsp;for (int j = 0; j < n2; j++)<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;R[j] = arr[m + 1 + j];<br>
+                                &nbsp;&nbsp;// Mezclar los arrays temporales<br>
+                                &nbsp;&nbsp;int i = 0, j = 0, k = l;<br>
+                                &nbsp;&nbsp;while (i < n1 && j < n2) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;if (L[i] <= R[j]) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[k] = L[i];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i++;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;} else {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[k] = R[j];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j++;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;k++;<br>
+                                &nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;// Copiar elementos restantes<br>
+                                &nbsp;&nbsp;while (i < n1) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;arr[k] = L[i];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;i++;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;k++;<br>
+                                &nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;while (j < n2) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;arr[k] = R[j];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;j++;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;k++;<br>
+                                &nbsp;&nbsp;}<br>
+                                }
+                            </div>
+                        </div>
+                        
+                        <div id="quick-sort" class="tab-pane">
+                            <h3>Quicksort (Ordenación Rápida)</h3>
+                            <p><strong>Concepto:</strong> Selecciona un elemento como pivote, particiona la lista alrededor del pivote y ordena recursivamente las sublistas.</p>
+                            <p><strong>Importancia:</strong> Es uno de los algoritmos más rápidos en la práctica para la mayoría de los casos.</p>
+                            <p><strong>Ciclos que usa:</strong> Utiliza recursión y bucles para la partición.</p>
+                            
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <h4 class="pros-title">Ventajas</h4>
+                                    <ul class="pros-list">
+                                        <li>Complejidad O(n log n) en promedio</li>
+                                        <li>Muy rápido en la práctica</li>
+                                        <li>Ordenamiento in-place</li>
+                                        <li>Cache-friendly</li>
+                                    </ul>
+                                </div>
+                                <div class="cons">
+                                    <h4 class="cons-title">Desventajas</h4>
+                                    <ul class="cons-list">
+                                        <li>Complejidad O(n²) en el peor caso</li>
+                                        <li>No es estable</li>
+                                        <li>Rendimiento depende de la selección del pivote</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Cuándo usarlo:</strong> Para la mayoría de aplicaciones generales donde se necesita alto rendimiento.</p>
+                            <p><strong>Cuándo no usarlo:</strong> Cuando se necesita estabilidad o garantía de rendimiento en el peor caso.</p>
+                            
+                            <div class="code-example">
+                                // Implementación de Quick Sort en Java<br>
+                                public static void quickSort(int[] arr, int low, int high) {<br>
+                                &nbsp;&nbsp;if (low < high) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;int pi = partition(arr, low, high);<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;quickSort(arr, low, pi - 1);<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;quickSort(arr, pi + 1, high);<br>
+                                &nbsp;&nbsp;}<br>
+                                }<br>
+                                <br>
+                                public static int partition(int[] arr, int low, int high) {<br>
+                                &nbsp;&nbsp;int pivot = arr[high];<br>
+                                &nbsp;&nbsp;int i = (low - 1);<br>
+                                &nbsp;&nbsp;for (int j = low; j < high; j++) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;if (arr[j] < pivot) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;i++;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// Intercambiar arr[i] y arr[j]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;int temp = arr[i];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[i] = arr[j];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[j] = temp;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;// Intercambiar arr[i+1] y arr[high] (o pivote)<br>
+                                &nbsp;&nbsp;int temp = arr[i + 1];<br>
+                                &nbsp;&nbsp;arr[i + 1] = arr[high];<br>
+                                &nbsp;&nbsp;arr[high] = temp;<br>
+                                &nbsp;&nbsp;return i + 1;<br>
+                                }
+                            </div>
+                        </div>
+                        
+                        <div id="heap-sort" class="tab-pane">
+                            <h3>Heapsort (Ordenación por Montículo)</h3>
+                            <p><strong>Concepto:</strong> Construye un montículo (heap) a partir de la lista y extrae repetidamente el elemento máximo/mínimo.</p>
+                            <p><strong>Importancia:</strong> Garantiza complejidad O(n log n) en todos los casos y es in-place.</p>
+                            <p><strong>Ciclos que usa:</strong> Bucles para construir el heap y extraer elementos.</p>
+                            
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <h4 class="pros-title">Ventajas</h4>
+                                    <ul class="pros-list">
+                                        <li>Complejidad O(n log n) garantizada</li>
+                                        <li>Ordenamiento in-place</li>
+                                        <li>No requiere memoria adicional</li>
+                                        <li>Consistente en rendimiento</li>
+                                    </ul>
+                                </div>
+                                <div class="cons">
+                                    <h4 class="cons-title">Desventajas</h4>
+                                    <ul class="cons-list">
+                                        <li>No es estable</li>
+                                        <li>Más lento en la práctica que Quicksort</li>
+                                        <li>No es cache-friendly</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Cuándo usarlo:</strong> Cuando se necesita garantía de rendimiento y memoria limitada.</p>
+                            <p><strong>Cuándo no usarlo:</strong> Cuando se necesita estabilidad o máximo rendimiento en la práctica.</p>
+                            
+                            <div class="code-example">
+                                // Implementación de Heap Sort en Java<br>
+                                public static void heapSort(int[] arr) {<br>
+                                &nbsp;&nbsp;int n = arr.length;<br>
+                                &nbsp;&nbsp;// Construir el heap (reorganizar el array)<br>
+                                &nbsp;&nbsp;for (int i = n / 2 - 1; i >= 0; i--)<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;heapify(arr, n, i);<br>
+                                &nbsp;&nbsp;// Extraer elementos uno por uno del heap<br>
+                                &nbsp;&nbsp;for (int i = n - 1; i > 0; i--) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;// Mover la raíz actual al final<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;int temp = arr[0];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;arr[0] = arr[i];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;arr[i] = temp;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;// Llamar heapify en el heap reducido<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;heapify(arr, i, 0);<br>
+                                &nbsp;&nbsp;}<br>
+                                }<br>
+                                <br>
+                                public static void heapify(int[] arr, int n, int i) {<br>
+                                &nbsp;&nbsp;int largest = i; // Inicializar largest como raíz<br>
+                                &nbsp;&nbsp;int l = 2 * i + 1; // izquierda = 2*i + 1<br>
+                                &nbsp;&nbsp;int r = 2 * i + 2; // derecha = 2*i + 2<br>
+                                &nbsp;&nbsp;// Si el hijo izquierdo es mayor que la raíz<br>
+                                &nbsp;&nbsp;if (l < n && arr[l] > arr[largest])<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;largest = l;<br>
+                                &nbsp;&nbsp;// Si el hijo derecho es mayor que largest<br>
+                                &nbsp;&nbsp;if (r < n && arr[r] > arr[largest])<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;largest = r;<br>
+                                &nbsp;&nbsp;// Si largest no es la raíz<br>
+                                &nbsp;&nbsp;if (largest != i) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;int swap = arr[i];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;arr[i] = arr[largest];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;arr[largest] = swap;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;// Recursivamente heapify el subárbol afectado<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;heapify(arr, n, largest);<br>
+                                &nbsp;&nbsp;}<br>
+                                }
+                            </div>
+                        </div>
+                        
+                        <div id="shell-sort" class="tab-pane">
+                            <h3>Shellsort</h3>
+                            <p><strong>Concepto:</strong> Es una generalización del ordenamiento por inserción que permite el intercambio de elementos distantes.</p>
+                            <p><strong>Importancia:</strong> Es más eficiente que los algoritmos O(n²) pero más simple que los O(n log n).</p>
+                            <p><strong>Ciclos que usa:</strong> Bucles anidados con diferentes espacios (gaps).</p>
+                            
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <h4 class="pros-title">Ventajas</h4>
+                                    <ul class="pros-list">
+                                        <li>Más eficiente que Insertion Sort</li>
+                                        <li>Ordenamiento in-place</li>
+                                        <li>Fácil de implementar</li>
+                                        <li>Buen rendimiento para listas medianas</li>
+                                    </ul>
+                                </div>
+                                <div class="cons">
+                                    <h4 class="cons-title">Desventajas</h4>
+                                    <ul class="cons-list">
+                                        <li>Complejidad depende de la secuencia de gaps</li>
+                                        <li>No es estable</li>
+                                        <li>Peor caso O(n²) con mala secuencia de gaps</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Cuándo usarlo:</strong> Para listas medianas o cuando se necesita un algoritmo simple pero más eficiente que Insertion Sort.</p>
+                            <p><strong>Cuándo no usarlo:</strong> Para listas muy grandes o cuando se necesita rendimiento óptimo.</p>
+                            
+                            <div class="code-example">
+                                // Implementación de Shell Sort en Java<br>
+                                public static void shellSort(int[] arr) {<br>
+                                &nbsp;&nbsp;int n = arr.length;<br>
+                                &nbsp;&nbsp;// Comenzar con un espacio grande, luego reducir el espacio<br>
+                                &nbsp;&nbsp;for (int gap = n/2; gap > 0; gap /= 2) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;for (int i = gap; i < n; i += 1) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;int temp = arr[i];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;int j;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for (j = i; j >= gap && arr[j - gap] > temp; j -= gap) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[j] = arr[j - gap];<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[j] = temp;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;}<br>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MÉTODOS DE BÚSQUEDA SECTION ===== -->
+        <section id="metodos-busqueda" class="section">
+            <h2 class="section-title">
+                <i class="fas fa-search"></i> Métodos de Búsqueda
+            </h2>
+            <div class="section-content">
+                <p>
+                    Los métodos de búsqueda permiten encontrar elementos específicos dentro de una 
+                    estructura de datos. La eficiencia de estos algoritmos varía según el contexto 
+                    y la estructura de los datos.
+                </p>
+                
+                <div class="algorithm-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-button active" data-tab="binary-search">Búsqueda Binaria</button>
+                        <button class="tab-button" data-tab="linear-search">Búsqueda Lineal</button>
+                    </div>
+                    
+                    <div class="tab-content">
+                        <div id="binary-search" class="tab-pane active">
+                            <h3>Búsqueda Binaria</h3>
+                            <p><strong>Concepto:</strong> Busca un elemento en una lista ordenada dividiendo repetidamente a la mitad la porción de la lista que podría contener el elemento.</p>
+                            <p><strong>Importancia:</strong> Es extremadamente eficiente para listas ordenadas con complejidad O(log n).</p>
+                            <p><strong>Ciclos que usa:</strong> Generalmente un bucle while o recursión para dividir la lista.</p>
+                            
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <h4 class="pros-title">Ventajas</h4>
+                                    <ul class="pros-list">
+                                        <li>Complejidad O(log n) muy eficiente</li>
+                                        <li>Ideal para listas grandes ordenadas</li>
+                                        <li>Requiere pocas comparaciones</li>
+                                    </ul>
+                                </div>
+                                <div class="cons">
+                                    <h4 class="cons-title">Desventajas</h4>
+                                    <ul class="cons-list">
+                                        <li>Requiere que la lista esté ordenada</li>
+                                        <li>No funciona con listas enlazadas</li>
+                                        <li>Más complejo de implementar que búsqueda lineal</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Cuándo usarlo:</strong> Cuando la lista está ordenada y se necesita búsqueda eficiente.</p>
+                            <p><strong>Cuándo no usarlo:</strong> Cuando la lista no está ordenada o es muy pequeña.</p>
+                            
+                            <div class="code-example">
+                                // Implementación de Binary Search en Java<br>
+                                public static int binarySearch(int[] arr, int x) {<br>
+                                &nbsp;&nbsp;int l = 0, r = arr.length - 1;<br>
+                                &nbsp;&nbsp;while (l <= r) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;int m = l + (r - l) / 2;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;// Verificar si x está en el medio<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;if (arr[m] == x)<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return m;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;// Si x es mayor, ignorar la mitad izquierda<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;if (arr[m] < x)<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l = m + 1;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;// Si x es menor, ignorar la mitad derecha<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;else<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;r = m - 1;<br>
+                                &nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;// Si llegamos aquí, el elemento no está presente<br>
+                                &nbsp;&nbsp;return -1;<br>
+                                }
+                            </div>
+                        </div>
+                        
+                        <div id="linear-search" class="tab-pane">
+                            <h3>Búsqueda Lineal</h3>
+                            <p><strong>Concepto:</strong> Recorre secuencialmente cada elemento de la lista hasta encontrar el elemento deseado o llegar al final.</p>
+                            <p><strong>Importancia:</strong> Es el algoritmo de búsqueda más simple y funciona en cualquier lista, ordenada o no.</p>
+                            <p><strong>Ciclos que usa:</strong> Un solo bucle para recorrer la lista.</p>
+                            
+                            <div class="pros-cons">
+                                <div class="pros">
+                                    <h4 class="pros-title">Ventajas</h4>
+                                    <ul class="pros-list">
+                                        <li>Simple de implementar</li>
+                                        <li>Funciona con listas no ordenadas</li>
+                                        <li>No requiere preparación de datos</li>
+                                        <li>Funciona con cualquier estructura de datos</li>
+                                    </ul>
+                                </div>
+                                <div class="cons">
+                                    <h4 class="cons-title">Desventajas</h4>
+                                    <ul class="cons-list">
+                                        <li>Complejidad O(n) ineficiente para listas grandes</li>
+                                        <li>No aprovecha el orden de los datos</li>
+                                        <li>Puede requerir recorrer toda la lista</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p><strong>Cuándo usarlo:</strong> Para listas pequeñas o cuando la lista no está ordenada.</p>
+                            <p><strong>Cuándo no usarlo:</strong> Para listas grandes ordenadas.</p>
+                            
+                            <div class="code-example">
+                                // Implementación de Linear Search en Java<br>
+                                public static int linearSearch(int[] arr, int x) {<br>
+                                &nbsp;&nbsp;int n = arr.length;<br>
+                                &nbsp;&nbsp;for (int i = 0; i < n; i++) {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;if (arr[i] == x)<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return i;<br>
+                                &nbsp;&nbsp;}<br>
+                                &nbsp;&nbsp;return -1;<br>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER SECTION ===== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fab fa-java"></i> JavaInfo
+                </div>
+                <p class="footer-text">
+                    Sitio educativo dedicado a proporcionar información completa y actualizada sobre 
+                    el lenguaje de programación Java y su ecosistema.
+                </p>
+                <div class="footer-social">
+                    <a href="#" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 JavaInfo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
